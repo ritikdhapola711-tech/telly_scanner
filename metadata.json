@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Camera-Based Automatic Winner Detection System",
+  "description": "Mobile-first PWA using live camera framing and client-side Tesseract.js OCR to scan four digital tally counters and automatically detect the winner.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
